@@ -51,7 +51,8 @@ labels, cells = [], []
 for day, level in sorted(chart.days.items()):
     week, row = divmod((day - start).days, 7)
     x, y = left + week * step, 75 + row * step
-    if day == first or day.day == 1:
+    # Leave two columns between labels when the chart starts mid-month.
+    if day.day == 1 or (day == first and (start + timedelta(days=13)).month == day.month):
         labels.append(f'<text x="{x}" y="65">{calendar.month_abbr[day.month]}</text>')
     cells.append(f'<rect x="{x}" y="{y}" width="14" height="14" rx="3" fill="{palette[level]}"/>')
 
@@ -65,7 +66,7 @@ if not total.replace(",", "").isdecimal():
 count_label = "contribution" if total == "1" else "contributions"
 
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="960" height="242" viewBox="0 0 960 242" role="img" aria-labelledby="title">
-  <title id="title">{total} {count_label} in the last year for NnaroTaruo</title>
+  <title id="title">{total} {count_label} in the last year for Wavv24</title>
   <style>
     .swell {{ animation: roll 7s linear infinite; }}
     @keyframes roll {{
@@ -107,4 +108,4 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="960" height="242" viewB
 </svg>
 """
 
-Path("assets/nnarotaruo-contributions.svg").write_bytes(svg.encode("utf-8"))
+Path("assets/wavv24-contributions.svg").write_bytes(svg.encode("utf-8"))

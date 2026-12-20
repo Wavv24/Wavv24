@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/nnarotaruo-surf.gif" width="960" alt="NnaroTaruo in vintage soul lettering beside Chicken Joe surfing a rolling wave at sunset" />
+  <img src="./assets/wavv24-surf.gif" width="960" alt="Wavv24 in vintage soul lettering beside Chicken Joe surfing a rolling wave at sunset" />
 </p>
 
 <h1>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  4th-year BSIT student at <strong>UC Main</strong> • Online as <strong>NnaroTaruo</strong><br>
+  4th-year BSIT student at <strong>UC Main</strong> • Online as <strong>Wavv24</strong><br>
   Learning to build useful web and mobile applications with AI-powered features.<br>
   Exploring software engineering, AI integration, and IoT projects.
 </p>
@@ -78,8 +78,8 @@
 ### GitHub Contributions
 
 <p align="center">
-  <a href="https://github.com/NnaroTaruo#contribution-activity">
-    <img src="./assets/nnarotaruo-contributions.svg" width="960" alt="My GitHub contribution calendar for the past year, with a wave of light moving over the grid" />
+  <a href="https://github.com/Wavv24#contribution-activity">
+    <img src="./assets/wavv24-contributions.svg" width="960" alt="My GitHub contribution calendar for the past year, with a wave of light moving over the grid" />
   </a>
 </p>
 
@@ -90,5 +90,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/nnarotaruo-footer.gif" width="960" alt="Chicken Joe surfing teal waves beneath an orange sunset" />
+  <img src="./assets/wavv24-footer.gif" width="960" alt="Chicken Joe surfing teal waves beneath an orange sunset" />
 </p>
